@@ -1,0 +1,170 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<title>5-Day Hypertrophy Workout</title>
+<style>
+:root{
+  --bg:#050814;--bg2:#0d1628;--panel:#111827;--panel2:#162238;--glass:rgba(255,255,255,.082);
+  --line:rgba(255,255,255,.13);--text:#f7faff;--muted:rgba(247,250,255,.68);--soft:rgba(247,250,255,.48);
+  --green:#62e6b8;--blue:#8ab6ff;--purple:#b99cff;--orange:#ffb86b;--red:#ff7b9c;--yellow:#f7d774;--teal:#66dfdf;
+  --radius:24px;--shadow:0 24px 80px rgba(0,0,0,.36);--safe-top:env(safe-area-inset-top,0px);--safe-bottom:env(safe-area-inset-bottom,0px)
+}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;min-height:100svh;color:var(--text);font-family:Inter,ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;background:radial-gradient(circle at 12% -10%,rgba(98,230,184,.26),transparent 34%),radial-gradient(circle at 102% 0%,rgba(138,182,255,.24),transparent 34%),linear-gradient(155deg,var(--bg) 0%,var(--bg2) 60%,#06111f 100%);overflow-x:hidden}button,input{font:inherit}button{cursor:pointer}
+.app{width:min(100%,1180px);margin:0 auto;padding:calc(12px + var(--safe-top)) 14px calc(26px + var(--safe-bottom))}
+.hero{position:sticky;top:0;z-index:20;padding:calc(5px + var(--safe-top)) 0 10px;background:linear-gradient(180deg,rgba(5,8,20,.97),rgba(5,8,20,.80) 70%,transparent);backdrop-filter:blur(18px)}
+.heroCard{position:relative;overflow:hidden;border:1px solid var(--line);border-radius:30px;padding:18px;background:linear-gradient(135deg,rgba(255,255,255,.13),rgba(255,255,255,.055));box-shadow:var(--shadow)}
+.heroCard:after{content:"";position:absolute;right:-70px;top:-80px;width:230px;height:230px;border-radius:50%;background:radial-gradient(circle,rgba(98,230,184,.24),transparent 70%);pointer-events:none}
+.eyebrow{color:var(--green);font-size:.74rem;font-weight:950;letter-spacing:.13em;text-transform:uppercase}h1{margin:6px 0 8px;font-size:clamp(1.8rem,7vw,4rem);line-height:.9;letter-spacing:-.065em}.subtitle{margin:0;color:var(--muted);font-size:.98rem;line-height:1.42;max-width:72ch}
+.stats{display:flex;gap:8px;flex-wrap:wrap;margin-top:14px}.chip{display:inline-flex;align-items:center;gap:6px;border:1px solid var(--line);border-radius:999px;padding:8px 10px;background:rgba(255,255,255,.075);color:var(--muted);font-size:.78rem;font-weight:850}.chip b{color:var(--text)}
+.dayNav{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:8px;margin:14px 0 12px}.dayBtn{border:1px solid var(--line);border-radius:18px;padding:11px 8px;background:rgba(255,255,255,.075);color:var(--text);text-align:center;min-height:62px}.dayBtn.active{border-color:rgba(98,230,184,.75);background:linear-gradient(135deg,rgba(98,230,184,.22),rgba(138,182,255,.12));box-shadow:0 10px 30px rgba(98,230,184,.08)}.dayBtn strong{display:block;font-size:.95rem}.dayBtn span{display:block;margin-top:3px;color:var(--muted);font-size:.68rem;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.toolbar{display:grid;grid-template-columns:1fr auto;gap:10px;margin:0 0 14px}.search{width:100%;border:1px solid var(--line);border-radius:18px;background:rgba(255,255,255,.08);color:var(--text);padding:13px 14px;outline:none;font-size:16px}.reset{border:1px solid var(--line);border-radius:18px;color:var(--text);background:rgba(255,255,255,.08);padding:0 14px;font-weight:900}
+.pageGrid{display:grid;gap:14px}.side{display:grid;gap:12px;align-content:start}.card{border:1px solid var(--line);border-radius:var(--radius);background:linear-gradient(135deg,rgba(255,255,255,.105),rgba(255,255,255,.052));box-shadow:0 18px 50px rgba(0,0,0,.24);padding:14px}.sectionHead{display:flex;align-items:end;justify-content:space-between;gap:12px;margin:4px 2px 10px}.sectionHead h2{margin:0;font-size:1rem;letter-spacing:-.02em}.sectionHead span{font-size:.78rem;color:var(--soft);font-weight:750}
+.snapshot{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}.metric{border:1px solid rgba(255,255,255,.105);border-radius:18px;padding:12px;background:rgba(0,0,0,.16)}.metric strong{display:block;font-size:1.25rem;letter-spacing:-.04em}.metric span{display:block;margin-top:3px;color:var(--muted);font-size:.7rem;font-weight:900;letter-spacing:.08em;text-transform:uppercase}
+.progressWrap{display:grid;gap:8px}.progressTop{display:flex;justify-content:space-between;color:var(--muted);font-size:.82rem;font-weight:850}.progressTrack{height:10px;border-radius:999px;background:rgba(255,255,255,.08);overflow:hidden}.progressBar{height:100%;width:0%;background:linear-gradient(90deg,var(--green),var(--blue));transition:.2s ease}
+.guideList{display:grid;gap:8px}.guide{border:1px solid rgba(255,255,255,.1);border-radius:16px;background:rgba(0,0,0,.14);padding:11px}.guide b{display:block;color:var(--green);font-size:.76rem;margin-bottom:3px}.guide span{color:var(--muted);font-size:.86rem;line-height:1.35}
+.workoutList{display:grid;gap:10px;max-height:none;overflow:visible;padding-bottom:8px}.exercise{position:relative;border:1px solid var(--line);border-radius:22px;background:linear-gradient(135deg,rgba(255,255,255,.098),rgba(255,255,255,.045));padding:13px;display:grid;grid-template-columns:auto 1fr;gap:12px;align-items:start;transition:.18s ease}.exercise.done{opacity:.58;filter:saturate(.75)}.exercise.done .exName{text-decoration:line-through;text-decoration-thickness:2px;text-decoration-color:rgba(98,230,184,.8)}
+.check{appearance:none;width:34px;height:34px;border-radius:12px;border:1px solid rgba(255,255,255,.22);background:rgba(0,0,0,.16);display:grid;place-items:center;margin:2px 0 0;flex:none}.check:checked{background:linear-gradient(135deg,var(--green),var(--blue));border:0}.check:checked:after{content:"✓";color:#06101b;font-weight:1000;font-size:1.05rem}
+.exTop{display:flex;align-items:start;justify-content:space-between;gap:10px}.exName{font-size:1.04rem;font-weight:950;letter-spacing:-.025em;line-height:1.16}.num{color:var(--soft);font-size:.78rem;font-weight:950;margin-right:6px}.tag{border:1px solid currentColor;border-radius:999px;padding:5px 8px;font-size:.7rem;font-weight:950;white-space:nowrap;background:rgba(255,255,255,.055)}.g-Chest{color:var(--blue)}.g-Back{color:var(--green)}.g-Shoulders,.g-Rear-Delts{color:var(--purple)}.g-Quads,.g-Hamstrings,.g-Glutes,.g-Lower-Leg{color:var(--orange)}.g-Triceps{color:var(--red)}.g-Biceps{color:var(--yellow)}.g-Core{color:var(--teal)}.g-Calves,.g-Traps{color:var(--teal)}
+.prescription{display:grid;grid-template-columns:120px 1fr;gap:8px;margin-top:10px}.pill{border:1px solid rgba(255,255,255,.1);background:rgba(0,0,0,.16);border-radius:16px;padding:10px}.pill .k{color:var(--soft);font-size:.66rem;font-weight:950;text-transform:uppercase;letter-spacing:.08em}.pill .v{margin-top:3px;font-size:.9rem;font-weight:950;line-height:1.25}.tip{margin-top:10px;color:var(--muted);font-size:.89rem;line-height:1.43}.tip b{color:var(--text)}
+.finish{border-color:rgba(247,215,116,.32);background:linear-gradient(135deg,rgba(247,215,116,.12),rgba(255,255,255,.05));grid-template-columns:auto 1fr}.finishIcon{width:34px;height:34px;border-radius:12px;display:grid;place-items:center;background:rgba(247,215,116,.16);border:1px solid rgba(247,215,116,.28);color:var(--yellow);font-weight:1000}
+.timerDock{position:sticky;bottom:calc(12px + var(--safe-bottom));z-index:15;margin-top:12px;border:1px solid var(--line);border-radius:22px;background:rgba(9,14,28,.82);backdrop-filter:blur(16px);box-shadow:0 18px 60px rgba(0,0,0,.35);padding:10px;display:grid;grid-template-columns:1fr 1fr 1fr;gap:8px}.timerBtn{min-height:44px;border:1px solid rgba(255,255,255,.13);border-radius:15px;background:rgba(255,255,255,.08);color:var(--text);font-weight:950}.timerDisplay{grid-column:1/-1;text-align:center;font-size:1.25rem;font-weight:1000;letter-spacing:-.03em;color:var(--green)}
+@media(min-width:720px){.app{padding-left:22px;padding-right:22px}.pageGrid{grid-template-columns:330px 1fr;align-items:start}.side{position:sticky;top:182px}.snapshot{grid-template-columns:1fr 1fr}.workoutList{gap:12px}.exercise{padding:15px}.exName{font-size:1.14rem}}
+@media(min-width:1024px){.pageGrid{grid-template-columns:360px 1fr}.workoutList{grid-template-columns:1fr 1fr;align-items:start}.finish{grid-column:1/-1}.heroCard{padding:22px}.dayBtn{min-height:66px}}
+@media(max-width:560px){.app{padding-left:12px;padding-right:12px}.dayNav{overflow-x:auto;display:flex;gap:8px;scrollbar-width:none;margin-left:-2px;margin-right:-2px;padding:0 2px 8px}.dayNav::-webkit-scrollbar{display:none}.dayBtn{min-width:88px}.toolbar{grid-template-columns:1fr}.reset{min-height:44px}.prescription{grid-template-columns:1fr}.exTop{display:grid;grid-template-columns:1fr auto}.tag{font-size:.68rem}.timerDock{grid-template-columns:1fr 1fr 1fr}}
+</style>
+</head>
+<body>
+<main class="app">
+  <section class="hero">
+    <div class="heroCard">
+      <div class="eyebrow">Workout Command Center</div>
+      <h1 id="title"></h1>
+      <p class="subtitle" id="subtitle"></p>
+      <div class="stats" id="stats"></div>
+      <nav class="dayNav" id="dayNav" aria-label="Workout day selector"></nav>
+    </div>
+  </section>
+
+  <section class="toolbar">
+    <input class="search" id="search" placeholder="Search exercises, muscle groups, or coaching cues..." />
+    <button class="reset" id="reset">Reset completed</button>
+  </section>
+
+  <section class="pageGrid">
+    <aside class="side">
+      <div class="card">
+        <div class="sectionHead"><h2>Session Snapshot</h2><span id="focusLabel"></span></div>
+        <div class="snapshot" id="snapshot"></div>
+      </div>
+      <div class="card">
+        <div class="sectionHead"><h2>Workout Progress</h2><span id="progressText"></span></div>
+        <div class="progressWrap">
+          <div class="progressTop"><span id="completeText">0 complete</span><span id="percentText">0%</span></div>
+          <div class="progressTrack"><div class="progressBar" id="progressBar"></div></div>
+        </div>
+      </div>
+      <div class="card">
+        <div class="sectionHead"><h2>Weekly Guidelines</h2><span>From plan</span></div>
+        <div class="guideList" id="guidelines"></div>
+      </div>
+      <div class="timerDock">
+        <div class="timerDisplay" id="sessionTimer">00:00</div>
+        <button class="timerBtn" id="startPause">Start</button>
+        <button class="timerBtn" id="rest90">90s Rest</button>
+        <button class="timerBtn" id="clearTimer">Clear</button>
+      </div>
+    </aside>
+
+    <section>
+      <div class="sectionHead"><h2>Full day workout</h2><span id="exerciseCount"></span></div>
+      <div class="workoutList" id="exerciseList"></div>
+    </section>
+  </section>
+</main>
+<script>
+const DATA = {"title": "5-Day Hypertrophy Program", "subtitle": "Friday–Tuesday hypertrophy plan with coaching cues, progression notes, and finishers.", "source": "Chat_GPT_Workout_Guidance.docx", "guidelines": [{"category": "Intensity", "target": "Mostly 1–2 reps in reserve (RIR)"}, {"category": "Isolation Exercises", "target": "Last set can approach failure"}, {"category": "Rest Periods", "target": "2–3 min compounds, 60–90 sec isolations"}, {"category": "Progression", "target": "Add reps first, then weight"}, {"category": "Deload", "target": "Every 6–8 weeks or when performance drops"}, {"category": "Recovery Days", "target": "Wednesday + Thursday"}], "days": [{"id": "friday", "name": "Friday", "short": "Fri", "focus": "Upper (Strength + Size)", "finish": "30-min incline walk → Sauna → Cold plunge (ideally delayed 1–2 hrs)", "exercises": [{"name": "Incline Dumbbell Press", "setsReps": "3 × 6–8", "tips": "Control the eccentric (2–3 sec). Slight incline (~30°) to emphasize upper chest without overloading front delts.", "group": "Chest"}, {"name": "Flat Machine Chest Press", "setsReps": "3 × 8–10", "tips": "Push close to failure while maintaining shoulder position. Machines are great here for stable overload.", "group": "Chest"}, {"name": "Chest-Supported Row", "setsReps": "3 × 6–8", "tips": "Pull elbows back; avoid shrugging to keep tension on mid-back.", "group": "Back"}, {"name": "Neutral-Grip Lat Pulldown", "setsReps": "3 × 8–10", "tips": "Drive elbows down toward your sides; avoid leaning back excessively.", "group": "Back"}, {"name": "Straight-Arm Cable Pulldown", "setsReps": "2 × 12–15", "tips": "Focus on lat stretch and keeping ribs down.", "group": "Back"}, {"name": "Seated DB Shoulder Press", "setsReps": "3 × 8–10", "tips": "Stop 1–2 reps shy of failure to protect recovery.", "group": "Shoulders"}, {"name": "Cable Lateral Raise", "setsReps": "3 × 12–15", "tips": "Lead with elbows; don’t swing. Slight pause at the top.", "group": "Shoulders"}, {"name": "EZ-Bar Curl", "setsReps": "3 × 8–10", "tips": "Keep elbows fixed; avoid turning it into a shoulder movement.", "group": "Biceps"}, {"name": "Cable Triceps Pushdown", "setsReps": "3 × 10–12", "tips": "Full lockout and controlled return.", "group": "Triceps"}], "exerciseCount": 9, "setCount": 26}, {"id": "saturday", "name": "Saturday", "short": "Sat", "focus": "Lower A (Quad Focus)", "finish": "No incline walk → Sauna → Cold plunge", "exercises": [{"name": "Seated Leg Curl", "setsReps": "3 × 10–15", "tips": "Start here to pre-fatigue hamstrings. Full stretch at bottom; control the negative.", "group": "Hamstrings"}, {"name": "Belt Squat", "setsReps": "4 × 8–10", "tips": "Use a stance that allows deep knee flexion. Keep torso upright and drive knees forward.", "group": "Quads"}, {"name": "Leg Press", "setsReps": "3 × 10–12", "tips": "Moderate stance; focus on controlled depth and constant tension.", "group": "Quads"}, {"name": "Romanian Deadlift", "setsReps": "3 × 8–10", "tips": "Hinge through hips; feel hamstring stretch rather than chasing weight.", "group": "Hamstrings"}, {"name": "Leg Extension", "setsReps": "2–3 × 12–15", "tips": "Hold peak contraction 1 second. Great final quad stimulus.", "group": "Quads"}, {"name": "Standing Calf Raise", "setsReps": "4 × 10–15", "tips": "Full stretch at bottom; don’t bounce.", "group": "Calves"}, {"name": "Hanging Leg Raise", "setsReps": "3 sets", "tips": "Control the pelvis; avoid swinging.", "group": "Core"}], "exerciseCount": 7, "setCount": 22}, {"id": "sunday", "name": "Sunday", "short": "Sun", "focus": "Push (Chest/Shoulder/Triceps)", "finish": "30-min incline walk → Sauna → Cold plunge (ideally delayed)", "exercises": [{"name": "Incline Smith Machine Press", "setsReps": "3 × 8–12", "tips": "Stable setup allows hard effort. Keep shoulder blades pinned.", "group": "Chest"}, {"name": "Machine Chest Press", "setsReps": "3 × 10–12", "tips": "Push close to failure; controlled negative.", "group": "Chest"}, {"name": "Cable Fly", "setsReps": "2 × 12–15", "tips": "Prioritize stretch and squeeze over load.", "group": "Chest"}, {"name": "Machine Shoulder Press", "setsReps": "3 × 10–12", "tips": "Avoid excessive depth if shoulders feel irritated.", "group": "Shoulders"}, {"name": "Cable Lateral Raise", "setsReps": "3 × 12–20", "tips": "Higher reps work well here; chase tension, not weight.", "group": "Shoulders"}, {"name": "Overhead Cable Extension", "setsReps": "3 × 10–12", "tips": "Excellent long-head triceps movement due to loaded stretch.", "group": "Triceps"}, {"name": "Rope Pushdown", "setsReps": "3 × 12–15", "tips": "Spread rope at bottom and fully contract.", "group": "Triceps"}], "exerciseCount": 7, "setCount": 20}, {"id": "monday", "name": "Monday", "short": "Mon", "focus": "Pull (Back/Biceps)", "finish": "30-min incline walk → Sauna → Cold plunge", "exercises": [{"name": "Weighted Pull-Up or Lat Pulldown", "setsReps": "3 × 8–10", "tips": "Use a controlled stretch; avoid turning reps into momentum swings.", "group": "Back"}, {"name": "Chest-Supported Row", "setsReps": "3 × 10–12", "tips": "Keep chest supported to reduce fatigue and maximize back tension.", "group": "Back"}, {"name": "Single-Arm Cable Row", "setsReps": "3 × 10–12", "tips": "Reach forward for a full lat stretch.", "group": "Back"}, {"name": "Reverse Pec Deck", "setsReps": "4 × 12–20", "tips": "Rear delts respond well to higher reps.", "group": "Rear Delts"}, {"name": "DB Shrugs", "setsReps": "3 × 10–12", "tips": "Pause at top; don’t roll shoulders.", "group": "Traps"}, {"name": "Incline DB Curl", "setsReps": "3 × 10–12", "tips": "Great long-head biceps stimulus due to shoulder extension.", "group": "Biceps"}, {"name": "Cable Curl", "setsReps": "3 × 12–15", "tips": "Keep constant tension throughout.", "group": "Biceps"}, {"name": "Tibialis Raise", "setsReps": "2 × 15–20", "tips": "Improves lower-leg balance and ankle strength.", "group": "Lower Leg"}], "exerciseCount": 8, "setCount": 24}, {"id": "tuesday", "name": "Tuesday", "short": "Tue", "focus": "Lower B (Posterior Focus)", "finish": "No incline walk → Sauna → Cold plunge", "exercises": [{"name": "Lying Leg Curl", "setsReps": "3 × 10–15", "tips": "Start here. Prioritize hamstring contraction before heavy compounds.", "group": "Hamstrings"}, {"name": "Romanian Deadlift", "setsReps": "3 × 8–10", "tips": "Keep lats tight and hips moving backward.", "group": "Hamstrings"}, {"name": "Hack Squat / Pendulum Squat", "setsReps": "3 × 8–12", "tips": "Deep controlled reps. Let knees travel naturally forward.", "group": "Quads"}, {"name": "Leg Press (Quad Bias)", "setsReps": "2–3 × 10–15", "tips": "Feet lower on platform + slightly narrower stance = more quad emphasis. Keep heels planted and avoid locking knees.", "group": "Quads"}, {"name": "Hip Thrust", "setsReps": "3 × 10–12", "tips": "Pause at top; avoid overextending the lower back.", "group": "Glutes"}, {"name": "Seated Calf Raise", "setsReps": "4 × 12–15", "tips": "Long stretch and controlled contraction.", "group": "Calves"}, {"name": "Cable Crunch", "setsReps": "3 sets", "tips": "Curl spine down; don’t just hinge at hips.", "group": "Core"}], "exerciseCount": 7, "setCount": 21}]};
+const $ = id => document.getElementById(id);
+const STORAGE = 'hypertrophyWorkoutDone.v2';
+let selected = DATA.days[0].id;
+let done = loadDone();
+let timerMode = 'session';
+let sessionSeconds = 0;
+let restSeconds = 0;
+let running = false;
+let interval = null;
+
+function esc(v){return String(v ?? '').replace(/[&<>'"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;',"'":'&#39;','"':'&quot;'}[c]));}
+function slug(v){return String(v).replace(/\s+/g,'-').replace(/[^a-zA-Z0-9-]/g,'');}
+function day(){return DATA.days.find(d=>d.id===selected)||DATA.days[0];}
+function loadDone(){try{return JSON.parse(localStorage.getItem(STORAGE)||'{}')}catch{return {}}}
+function saveDone(){localStorage.setItem(STORAGE, JSON.stringify(done));}
+function doneKey(did, i){return `${did}:${i}`;}
+function fmt(sec){const m=Math.floor(sec/60),s=sec%60;return `${String(m).padStart(2,'0')}:${String(s).padStart(2,'0')}`;}
+
+function render(){
+  const totalExercises = DATA.days.reduce((a,d)=>a+d.exercises.length,0);
+  $('title').textContent = DATA.title;
+  $('subtitle').textContent = DATA.subtitle;
+  $('stats').innerHTML = `<span class="chip">Schedule <b>Friday–Tuesday</b></span><span class="chip">Days <b>${DATA.days.length}</b></span><span class="chip">Exercises <b>${totalExercises}</b></span><span class="chip">Recovery <b>Wed + Thu</b></span>`;
+  $('dayNav').innerHTML = DATA.days.map(d=>`<button class="dayBtn ${d.id===selected?'active':''}" data-id="${d.id}"><strong>${esc(d.short)}</strong><span>${esc(d.focus)}</span></button>`).join('');
+  document.querySelectorAll('.dayBtn').forEach(b=>b.onclick=()=>{selected=b.dataset.id;render();window.scrollTo({top:0,behavior:'smooth'});});
+  $('guidelines').innerHTML = DATA.guidelines.map(g=>`<div class="guide"><b>${esc(g.category)}</b><span>${esc(g.target)}</span></div>`).join('');
+  renderDay();
+}
+
+function renderDay(){
+  const d = day();
+  $('focusLabel').textContent = d.focus;
+  $('snapshot').innerHTML = `<div class="metric"><strong>${d.name}</strong><span>Day</span></div><div class="metric"><strong>${d.exerciseCount}</strong><span>Exercises</span></div><div class="metric"><strong>${d.setCount}</strong><span>Approx sets</span></div><div class="metric"><strong>${d.focus.split(' ')[0]}</strong><span>Focus</span></div>`;
+  renderExercises();
+  updateProgress();
+}
+
+function renderExercises(){
+  const d = day();
+  const q = $('search').value.trim().toLowerCase();
+  const filtered = d.exercises.map((e,i)=>({...e,i})).filter(e=>!q || [e.name,e.group,e.tips,e.setsReps].join(' ').toLowerCase().includes(q));
+  $('exerciseCount').textContent = `${filtered.length} shown / ${d.exercises.length} total`;
+  $('exerciseList').innerHTML = filtered.map(e=>{
+    const checked = !!done[doneKey(d.id,e.i)];
+    const cls = `g-${slug(e.group)}`;
+    return `<article class="exercise ${checked?'done':''}"><input class="check" type="checkbox" ${checked?'checked':''} data-index="${e.i}" aria-label="Mark ${esc(e.name)} complete"><div><div class="exTop"><div class="exName"><span class="num">${e.i+1}</span>${esc(e.name)}</div><div class="tag ${cls}">${esc(e.group)}</div></div><div class="prescription"><div class="pill"><div class="k">Sets × Reps</div><div class="v">${esc(e.setsReps)}</div></div><div class="pill"><div class="k">Rest guide</div><div class="v">Compound 2–3 min · Isolation 60–90 sec</div></div></div><div class="tip"><b>Coaching cue:</b> ${esc(e.tips)}</div></div></article>`;
+  }).join('') + `<article class="exercise finish"><div class="finishIcon">✓</div><div><div class="exTop"><div class="exName">Finish</div><div class="tag g-Core">Recovery</div></div><div class="tip"><b>End routine:</b> ${esc(d.finish)}</div></div></article>`;
+  document.querySelectorAll('.check').forEach(c=>c.onchange=()=>{done[doneKey(d.id,c.dataset.index)]=c.checked;if(!c.checked)delete done[doneKey(d.id,c.dataset.index)];saveDone();renderExercises();updateProgress();});
+}
+
+function updateProgress(){
+  const d = day();
+  const completed = d.exercises.filter((_,i)=>done[doneKey(d.id,i)]).length;
+  const pct = d.exercises.length ? Math.round(completed/d.exercises.length*100) : 0;
+  $('progressText').textContent = `${completed} / ${d.exercises.length}`;
+  $('completeText').textContent = `${completed} complete`;
+  $('percentText').textContent = `${pct}%`;
+  $('progressBar').style.width = pct + '%';
+}
+
+function tick(){
+  if(!running) return;
+  if(timerMode === 'rest'){
+    restSeconds = Math.max(0, restSeconds-1);
+    $('sessionTimer').textContent = fmt(restSeconds);
+    if(restSeconds === 0){running=false;timerMode='session';$('startPause').textContent='Start';}
+  } else {
+    sessionSeconds++;
+    $('sessionTimer').textContent = fmt(sessionSeconds);
+  }
+}
+function ensureInterval(){if(!interval) interval = setInterval(tick,1000);}
+$('startPause').onclick = () => {timerMode='session';running=!running;$('startPause').textContent=running?'Pause':'Start';$('sessionTimer').textContent=fmt(sessionSeconds);ensureInterval();};
+$('rest90').onclick = () => {timerMode='rest';restSeconds=90;running=true;$('startPause').textContent='Pause';$('sessionTimer').textContent=fmt(restSeconds);ensureInterval();};
+$('clearTimer').onclick = () => {running=false;timerMode='session';sessionSeconds=0;restSeconds=0;$('startPause').textContent='Start';$('sessionTimer').textContent='00:00';};
+$('search').addEventListener('input', renderExercises);
+$('reset').onclick = () => {const d=day();d.exercises.forEach((_,i)=>delete done[doneKey(d.id,i)]);saveDone();renderExercises();updateProgress();};
+render();
+</script>
+</body>
+</html>
