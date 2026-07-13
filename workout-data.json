@@ -1,0 +1,572 @@
+{
+  "title": "5-Day Hypertrophy Program",
+  "subtitle": "Friday–Tuesday hypertrophy plan with coaching cues, progression notes, and finishers.",
+  "source": "Chat_GPT_Workout_Guidance.docx",
+  "guidelines": [
+    {
+      "category": "Intensity",
+      "target": "Mostly 1–2 reps in reserve (RIR)"
+    },
+    {
+      "category": "Isolation Exercises",
+      "target": "Last set can approach failure"
+    },
+    {
+      "category": "Rest Periods",
+      "target": "2–3 min compounds, 60–90 sec isolations"
+    },
+    {
+      "category": "Progression",
+      "target": "Add reps first, then weight"
+    },
+    {
+      "category": "Deload",
+      "target": "Every 6–8 weeks or when performance drops"
+    },
+    {
+      "category": "Recovery Days",
+      "target": "Wednesday + Thursday"
+    }
+  ],
+  "days": [
+    {
+      "id": "friday",
+      "name": "Friday",
+      "short": "Fri",
+      "focus": "Upper (Strength + Size)",
+      "finish": "30-min incline walk → Sauna → Cold plunge (ideally delayed 1–2 hrs)",
+      "exercises": [
+        {
+          "id": "incline-dumbbell-press",
+          "name": "Incline Dumbbell Press",
+          "group": "Chest",
+          "setsReps": "3 × 6–8",
+          "tips": "Control the eccentric (2–3 sec). Slight incline (~30°) to emphasize upper chest without overloading front delts.",
+          "alternate": {
+            "name": "Low-Incline Barbell Press",
+            "group": "Chest",
+            "setsReps": "3 × 6–8",
+            "tips": "Use a 15–30 degree bench and controlled eccentric to keep upper-chest bias while using a barbell setup."
+          }
+        },
+        {
+          "id": "flat-machine-chest-press",
+          "name": "Flat Machine Chest Press",
+          "group": "Chest",
+          "setsReps": "3 × 8–10",
+          "tips": "Push close to failure while maintaining shoulder position. Machines are great here for stable overload.",
+          "alternate": {
+            "name": "Flat Dumbbell Bench Press",
+            "group": "Chest",
+            "setsReps": "3 × 8–10",
+            "tips": "Keep shoulder blades tucked and use a full range; dumbbells replace machine path with free-weight stability demand."
+          }
+        },
+        {
+          "id": "chest-supported-row",
+          "name": "Chest-Supported Row",
+          "group": "Back",
+          "setsReps": "3 × 6–8",
+          "tips": "Pull elbows back; avoid shrugging to keep tension on mid-back.",
+          "alternate": {
+            "name": "Seated Cable Row (Neutral Grip)",
+            "group": "Back",
+            "setsReps": "3 × 8–12",
+            "tips": "Drive elbows back and avoid torso swing; cable row keeps constant tension without the chest-supported machine."
+          }
+        },
+        {
+          "id": "neutral-grip-lat-pulldown",
+          "name": "Neutral-Grip Lat Pulldown",
+          "group": "Back",
+          "setsReps": "3 × 8–10",
+          "tips": "Drive elbows down toward your sides; avoid leaning back excessively.",
+          "alternate": {
+            "name": "Assisted Pull-Up (Neutral or Pronated)",
+            "group": "Back",
+            "setsReps": "3 × 8–10",
+            "tips": "Use assistance as needed and pull elbows toward ribs to train lats similarly with bodyweight-based equipment."
+          }
+        },
+        {
+          "id": "straight-arm-cable-pulldown",
+          "name": "Straight-Arm Cable Pulldown",
+          "group": "Back",
+          "setsReps": "2 × 12–15",
+          "tips": "Focus on lat stretch and keeping ribs down.",
+          "alternate": {
+            "name": "Dumbbell Pullover",
+            "group": "Back",
+            "setsReps": "2 × 12–15",
+            "tips": "Keep ribs down and slight elbow bend; focus on lat stretch and shoulder extension with a dumbbell."
+          }
+        },
+        {
+          "id": "seated-db-shoulder-press",
+          "name": "Seated DB Shoulder Press",
+          "group": "Shoulders",
+          "setsReps": "3 × 8–10",
+          "tips": "Stop 1–2 reps shy of failure to protect recovery.",
+          "alternate": {
+            "name": "Machine Shoulder Press",
+            "group": "Shoulders",
+            "setsReps": "3 × 8–10",
+            "tips": "Use a pain-free range and controlled lockout; machine version reduces stabilization demand vs dumbbells."
+          }
+        },
+        {
+          "id": "cable-lateral-raise",
+          "name": "Cable Lateral Raise",
+          "group": "Shoulders",
+          "setsReps": "3 × 12–15",
+          "tips": "Lead with elbows; don’t swing. Slight pause at the top.",
+          "alternate": {
+            "name": "Dumbbell Lateral Raise",
+            "group": "Shoulders",
+            "setsReps": "3 × 12–20",
+            "tips": "Slight torso lean and soft elbows; raise in the scapular plane and pause briefly near shoulder height."
+          }
+        },
+        {
+          "id": "ez-bar-curl",
+          "name": "EZ-Bar Curl",
+          "group": "Biceps",
+          "setsReps": "3 × 8–10",
+          "tips": "Keep elbows fixed; avoid turning it into a shoulder movement.",
+          "alternate": {
+            "name": "Cable EZ-Bar Curl",
+            "group": "Biceps",
+            "setsReps": "3 × 8–10",
+            "tips": "Pin elbows and keep tension continuous by avoiding rest at the bottom of each rep."
+          }
+        },
+        {
+          "id": "cable-triceps-pushdown",
+          "name": "Cable Triceps Pushdown",
+          "group": "Triceps",
+          "setsReps": "3 × 10–12",
+          "tips": "Full lockout and controlled return.",
+          "alternate": {
+            "name": "Close-Grip Push-Up",
+            "group": "Triceps",
+            "setsReps": "3 × 10–15",
+            "tips": "Keep elbows tucked and body rigid; elevate hands on a bench if needed to match target rep range."
+          }
+        }
+      ]
+    },
+    {
+      "id": "saturday",
+      "name": "Saturday",
+      "short": "Sat",
+      "focus": "Lower A (Quad Focus)",
+      "finish": "No incline walk → Sauna → Cold plunge",
+      "exercises": [
+        {
+          "id": "seated-leg-curl",
+          "name": "Seated Leg Curl",
+          "group": "Hamstrings",
+          "setsReps": "3 × 10–15",
+          "tips": "Start here to pre-fatigue hamstrings. Full stretch at bottom; control the negative.",
+          "alternate": {
+            "name": "Dumbbell Romanian Deadlift",
+            "group": "Hamstrings",
+            "setsReps": "3 × 10–15",
+            "tips": "Use a hip hinge and slow lowering to load hamstrings through lengthened range without curl machine access."
+          }
+        },
+        {
+          "id": "belt-squat",
+          "name": "Belt Squat",
+          "group": "Quads",
+          "setsReps": "4 × 8–10",
+          "tips": "Use a stance that allows deep knee flexion. Keep torso upright and drive knees forward.",
+          "alternate": {
+            "name": "Heels-Elevated Goblet Squat",
+            "group": "Quads",
+            "setsReps": "4 × 8–10",
+            "tips": "Elevate heels and keep torso upright to bias quads with a single dumbbell or kettlebell."
+          }
+        },
+        {
+          "id": "leg-press",
+          "name": "Leg Press",
+          "group": "Quads",
+          "setsReps": "3 × 10–12",
+          "tips": "Moderate stance; focus on controlled depth and constant tension.",
+          "alternate": {
+            "name": "Front-Foot Elevated Split Squat",
+            "group": "Quads",
+            "setsReps": "3 × 10–12",
+            "tips": "Drive knee forward over toes and control depth; this mimics quad-dominant knee flexion without leg press."
+          }
+        },
+        {
+          "id": "romanian-deadlift",
+          "name": "Romanian Deadlift",
+          "group": "Hamstrings",
+          "setsReps": "3 × 8–10",
+          "tips": "Hinge through hips; feel hamstring stretch rather than chasing weight.",
+          "alternate": {
+            "name": "45-Degree Back Extension (Glute-Ham Bias)",
+            "group": "Hamstrings",
+            "setsReps": "3 × 8–12",
+            "tips": "Round upper back slightly and hinge at hips to load hamstrings and glutes; hold plate at chest if needed."
+          }
+        },
+        {
+          "id": "leg-extension",
+          "name": "Leg Extension",
+          "group": "Quads",
+          "setsReps": "2–3 × 12–15",
+          "tips": "Hold peak contraction 1 second. Great final quad stimulus.",
+          "alternate": {
+            "name": "Spanish Squat",
+            "group": "Quads",
+            "setsReps": "2–3 × 12–15",
+            "tips": "Use a strong strap/band behind knees, sit back and stay upright to emphasize knee extension demand."
+          }
+        },
+        {
+          "id": "standing-calf-raise",
+          "name": "Standing Calf Raise",
+          "group": "Calves",
+          "setsReps": "4 × 10–15",
+          "tips": "Full stretch at bottom; don’t bounce.",
+          "alternate": {
+            "name": "Single-Leg Calf Raise on Step",
+            "group": "Calves",
+            "setsReps": "4 × 10–15",
+            "tips": "Use full stretch and pause at top; hold a dumbbell for loading progression."
+          }
+        },
+        {
+          "id": "hanging-leg-raise",
+          "name": "Hanging Leg Raise",
+          "group": "Core",
+          "setsReps": "3 sets",
+          "tips": "Control the pelvis; avoid swinging.",
+          "alternate": {
+            "name": "Reverse Crunch on Bench",
+            "group": "Core",
+            "setsReps": "3 sets",
+            "tips": "Posteriorly tilt pelvis and control descent to train lower-abdominal function without hanging setup."
+          }
+        }
+      ]
+    },
+    {
+      "id": "sunday",
+      "name": "Sunday",
+      "short": "Sun",
+      "focus": "Push (Chest/Shoulder/Triceps)",
+      "finish": "30-min incline walk → Sauna → Cold plunge (ideally delayed)",
+      "exercises": [
+        {
+          "id": "incline-smith-machine-press",
+          "name": "Incline Smith Machine Press",
+          "group": "Chest",
+          "setsReps": "3 × 8–12",
+          "tips": "Stable setup allows hard effort. Keep shoulder blades pinned.",
+          "alternate": {
+            "name": "Incline Dumbbell Press",
+            "group": "Chest",
+            "setsReps": "3 × 8–12",
+            "tips": "Use a low incline and controlled tempo; dumbbells allow natural shoulder path versus fixed Smith bar."
+          }
+        },
+        {
+          "id": "machine-chest-press",
+          "name": "Machine Chest Press",
+          "group": "Chest",
+          "setsReps": "3 × 10–12",
+          "tips": "Push close to failure; controlled negative.",
+          "alternate": {
+            "name": "Barbell Bench Press",
+            "group": "Chest",
+            "setsReps": "3 × 10–12",
+            "tips": "Keep scapulae retracted and feet planted; use spotter/safeties and stop shy of form breakdown."
+          }
+        },
+        {
+          "id": "cable-fly",
+          "name": "Cable Fly",
+          "group": "Chest",
+          "setsReps": "2 × 12–15",
+          "tips": "Prioritize stretch and squeeze over load.",
+          "alternate": {
+            "name": "Dumbbell Fly (Flat or Low Incline)",
+            "group": "Chest",
+            "setsReps": "2 × 12–15",
+            "tips": "Use slight elbow bend and controlled stretch; keep range pain-free for anterior shoulder comfort."
+          }
+        },
+        {
+          "id": "machine-shoulder-press",
+          "name": "Machine Shoulder Press",
+          "group": "Shoulders",
+          "setsReps": "3 × 10–12",
+          "tips": "Avoid excessive depth if shoulders feel irritated.",
+          "alternate": {
+            "name": "Seated Dumbbell Shoulder Press",
+            "group": "Shoulders",
+            "setsReps": "3 × 10–12",
+            "tips": "Brace trunk and press in a slight arc; dumbbells provide a joint-friendly path when machine is unavailable."
+          }
+        },
+        {
+          "id": "cable-lateral-raise",
+          "name": "Cable Lateral Raise",
+          "group": "Shoulders",
+          "setsReps": "3 × 12–20",
+          "tips": "Higher reps work well here; chase tension, not weight.",
+          "alternate": {
+            "name": "Dumbbell Lateral Raise",
+            "group": "Shoulders",
+            "setsReps": "3 × 12–20",
+            "tips": "Slight torso lean and soft elbows; raise in the scapular plane and pause briefly near shoulder height."
+          }
+        },
+        {
+          "id": "overhead-cable-extension",
+          "name": "Overhead Cable Extension",
+          "group": "Triceps",
+          "setsReps": "3 × 10–12",
+          "tips": "Excellent long-head triceps movement due to loaded stretch.",
+          "alternate": {
+            "name": "Seated Overhead Dumbbell Triceps Extension",
+            "group": "Triceps",
+            "setsReps": "3 × 10–12",
+            "tips": "Lower under control and keep elbows mostly fixed to target long-head triceps in a deep stretch."
+          }
+        },
+        {
+          "id": "rope-pushdown",
+          "name": "Rope Pushdown",
+          "group": "Triceps",
+          "setsReps": "3 × 12–15",
+          "tips": "Spread rope at bottom and fully contract.",
+          "alternate": {
+            "name": "Lying EZ-Bar Skull Crusher",
+            "group": "Triceps",
+            "setsReps": "3 × 12–15",
+            "tips": "Bring bar behind forehead for stretch and keep upper arms stable; reduce load before form breaks."
+          }
+        }
+      ]
+    },
+    {
+      "id": "monday",
+      "name": "Monday",
+      "short": "Mon",
+      "focus": "Pull (Back/Biceps)",
+      "finish": "30-min incline walk → Sauna → Cold plunge",
+      "exercises": [
+        {
+          "id": "weighted-pull-up-or-lat-pulldown",
+          "name": "Weighted Pull-Up or Lat Pulldown",
+          "group": "Back",
+          "setsReps": "3 × 8–10",
+          "tips": "Use a controlled stretch; avoid turning reps into momentum swings.",
+          "alternate": {
+            "name": "Single-Arm Half-Kneeling Lat Pulldown",
+            "group": "Back",
+            "setsReps": "3 × 8–10",
+            "tips": "Drive elbow to hip and avoid torso rotation; cable setup helps match lat line of pull when pull-up station is limited."
+          }
+        },
+        {
+          "id": "chest-supported-row",
+          "name": "Chest-Supported Row",
+          "group": "Back",
+          "setsReps": "3 × 10–12",
+          "tips": "Keep chest supported to reduce fatigue and maximize back tension.",
+          "alternate": {
+            "name": "Seated Cable Row (Neutral Grip)",
+            "group": "Back",
+            "setsReps": "3 × 8–12",
+            "tips": "Drive elbows back and avoid torso swing; cable row keeps constant tension without the chest-supported machine."
+          }
+        },
+        {
+          "id": "single-arm-cable-row",
+          "name": "Single-Arm Cable Row",
+          "group": "Back",
+          "setsReps": "3 × 10–12",
+          "tips": "Reach forward for a full lat stretch.",
+          "alternate": {
+            "name": "Single-Arm Dumbbell Row",
+            "group": "Back",
+            "setsReps": "3 × 10–12",
+            "tips": "Support torso on bench/rack, pull elbow toward hip and control eccentric for full lat range."
+          }
+        },
+        {
+          "id": "reverse-pec-deck",
+          "name": "Reverse Pec Deck",
+          "group": "Rear Delts",
+          "setsReps": "4 × 12–20",
+          "tips": "Rear delts respond well to higher reps.",
+          "alternate": {
+            "name": "Cable Rear-Delt Fly",
+            "group": "Rear Delts",
+            "setsReps": "4 × 12–20",
+            "tips": "Use crossed cables or dual handles and move through shoulder horizontal abduction without shrugging."
+          }
+        },
+        {
+          "id": "db-shrugs",
+          "name": "DB Shrugs",
+          "group": "Traps",
+          "setsReps": "3 × 10–12",
+          "tips": "Pause at top; don’t roll shoulders.",
+          "alternate": {
+            "name": "Barbell Shrug",
+            "group": "Traps",
+            "setsReps": "3 × 10–12",
+            "tips": "Lift straight up, pause at top and avoid rolling shoulders; straps can help if grip limits output."
+          }
+        },
+        {
+          "id": "incline-db-curl",
+          "name": "Incline DB Curl",
+          "group": "Biceps",
+          "setsReps": "3 × 10–12",
+          "tips": "Great long-head biceps stimulus due to shoulder extension.",
+          "alternate": {
+            "name": "Bayesian Cable Curl",
+            "group": "Biceps",
+            "setsReps": "3 × 10–12",
+            "tips": "Step forward from low pulley so shoulder stays extended; keep elbows from drifting forward."
+          }
+        },
+        {
+          "id": "cable-curl",
+          "name": "Cable Curl",
+          "group": "Biceps",
+          "setsReps": "3 × 12–15",
+          "tips": "Keep constant tension throughout.",
+          "alternate": {
+            "name": "Alternating Dumbbell Curl",
+            "group": "Biceps",
+            "setsReps": "3 × 12–15",
+            "tips": "Supinate hard at top and lower slowly; avoid torso swing to keep tension on biceps."
+          }
+        },
+        {
+          "id": "tibialis-raise",
+          "name": "Tibialis Raise",
+          "group": "Lower Leg",
+          "setsReps": "2 × 15–20",
+          "tips": "Improves lower-leg balance and ankle strength.",
+          "alternate": {
+            "name": "Banded Dorsiflexion Raise",
+            "group": "Lower Leg",
+            "setsReps": "2 × 15–20",
+            "tips": "Anchor band low and pull toes toward shin through full range with controlled tempo."
+          }
+        }
+      ]
+    },
+    {
+      "id": "tuesday",
+      "name": "Tuesday",
+      "short": "Tue",
+      "focus": "Lower B (Posterior Focus)",
+      "finish": "No incline walk → Sauna → Cold plunge",
+      "exercises": [
+        {
+          "id": "lying-leg-curl",
+          "name": "Lying Leg Curl",
+          "group": "Hamstrings",
+          "setsReps": "3 × 10–15",
+          "tips": "Start here. Prioritize hamstring contraction before heavy compounds.",
+          "alternate": {
+            "name": "Stability Ball Leg Curl",
+            "group": "Hamstrings",
+            "setsReps": "3 × 10–15",
+            "tips": "Bridge hips up, curl heels toward glutes and control extension to maintain hamstring tension."
+          }
+        },
+        {
+          "id": "romanian-deadlift",
+          "name": "Romanian Deadlift",
+          "group": "Hamstrings",
+          "setsReps": "3 × 8–10",
+          "tips": "Keep lats tight and hips moving backward.",
+          "alternate": {
+            "name": "45-Degree Back Extension (Glute-Ham Bias)",
+            "group": "Hamstrings",
+            "setsReps": "3 × 8–12",
+            "tips": "Round upper back slightly and hinge at hips to load hamstrings and glutes; hold plate at chest if needed."
+          }
+        },
+        {
+          "id": "hack-squat-pendulum-squat",
+          "name": "Hack Squat / Pendulum Squat",
+          "group": "Quads",
+          "setsReps": "3 × 8–12",
+          "tips": "Deep controlled reps. Let knees travel naturally forward.",
+          "alternate": {
+            "name": "High-Bar Back Squat",
+            "group": "Quads",
+            "setsReps": "3 × 8–12",
+            "tips": "Use heels elevated if needed and maintain upright torso to emphasize quads similarly to machine squat patterns."
+          }
+        },
+        {
+          "id": "leg-press-quad-bias",
+          "name": "Leg Press (Quad Bias)",
+          "group": "Quads",
+          "setsReps": "2–3 × 10–15",
+          "tips": "Feet lower on platform + slightly narrower stance = more quad emphasis. Keep heels planted and avoid locking knees.",
+          "alternate": {
+            "name": "Cyclist Squat (DB or Barbell)",
+            "group": "Quads",
+            "setsReps": "2–3 × 10–15",
+            "tips": "Use a narrow stance with heels elevated and drive knees forward to replicate quad-biased press mechanics."
+          }
+        },
+        {
+          "id": "hip-thrust",
+          "name": "Hip Thrust",
+          "group": "Glutes",
+          "setsReps": "3 × 10–12",
+          "tips": "Pause at top; avoid overextending the lower back.",
+          "alternate": {
+            "name": "Cable Pull-Through",
+            "group": "Glutes",
+            "setsReps": "3 × 10–12",
+            "tips": "Hinge back then squeeze glutes hard to finish; keep spine neutral and shins mostly vertical."
+          }
+        },
+        {
+          "id": "seated-calf-raise",
+          "name": "Seated Calf Raise",
+          "group": "Calves",
+          "setsReps": "4 × 12–15",
+          "tips": "Long stretch and controlled contraction.",
+          "alternate": {
+            "name": "Donkey Calf Raise",
+            "group": "Calves",
+            "setsReps": "4 × 12–15",
+            "tips": "Load hips/backpack as needed and use slow eccentrics to emphasize soleus and gastroc through deep ROM."
+          }
+        },
+        {
+          "id": "cable-crunch",
+          "name": "Cable Crunch",
+          "group": "Core",
+          "setsReps": "3 sets",
+          "tips": "Curl spine down; don’t just hinge at hips.",
+          "alternate": {
+            "name": "Weighted Decline Crunch",
+            "group": "Core",
+            "setsReps": "3 sets",
+            "tips": "Curl through spine segment by segment and avoid hip-dominant motion; hold plate to progress load."
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+/*
+  Theme tokens:
+  - Color palette and translucency values used across components.
+  - Safe-area variables make the layout friendlier on iOS notched devices.
+*/
+:root{
+  --bg:#050814;--bg2:#0d1628;--panel:#111827;--panel2:#162238;--glass:rgba(255,255,255,.082);
+  --line:rgba(255,255,255,.13);--text:#f7faff;--muted:rgba(247,250,255,.68);--soft:rgba(247,250,255,.48);
+  --green:#62e6b8;--blue:#8ab6ff;--purple:#b99cff;--orange:#ffb86b;--red:#ff7b9c;--yellow:#f7d774;--teal:#66dfdf;
+  --radius:24px;--shadow:0 24px 80px rgba(0,0,0,.36);--safe-top:env(safe-area-inset-top,0px);--safe-bottom:env(safe-area-inset-bottom,0px)
+}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;min-height:100svh;color:var(--text);font-family:Inter,ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;background:radial-gradient(circle at 12% -10%,rgba(98,230,184,.26),transparent 34%),radial-gradient(circle at 102% 0%,rgba(138,182,255,.24),transparent 34%),linear-gradient(155deg,var(--bg) 0%,var(--bg2) 60%,#06111f 100%);overflow-x:hidden}button,input{font:inherit}button{cursor:pointer}
+
+/* Global layout wrappers for page max-width and top/bottom breathing room. */
+.app{width:min(100%,1180px);margin:0 auto;padding:calc(12px + var(--safe-top)) 14px calc(26px + var(--safe-bottom))}
+
+/* Sticky hero keeps the active day context visible while scrolling. */
+.hero{position:sticky;top:0;z-index:20;padding:calc(5px + var(--safe-top)) 0 10px;background:transparent}
+.heroCard{position:relative;overflow:hidden;border:1px solid var(--line);border-radius:30px;padding:18px;background:linear-gradient(135deg,rgba(255,255,255,.13),rgba(255,255,255,.055));backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px);box-shadow:var(--shadow)}
+.heroCard:after{content:"";position:absolute;right:-70px;top:-80px;width:230px;height:230px;border-radius:50%;background:radial-gradient(circle,rgba(98,230,184,.24),transparent 70%);pointer-events:none}
+.eyebrow{color:var(--green);font-size:.74rem;font-weight:950;letter-spacing:.13em;text-transform:uppercase}h1{margin:6px 0 8px;font-size:clamp(1.8rem,7vw,4rem);line-height:.9;letter-spacing:-.065em}.subtitle{margin:0;color:var(--muted);font-size:.98rem;line-height:1.42;max-width:72ch}
+.stats{display:flex;gap:8px;flex-wrap:wrap;margin-top:14px}.chip{display:inline-flex;align-items:center;gap:6px;border:1px solid var(--line);border-radius:999px;padding:8px 10px;background:rgba(255,255,255,.075);color:var(--muted);font-size:.78rem;font-weight:850}.chip b{color:var(--text)}
+
+/* Day selector buttons switch which workout is rendered in JS. */
+.dayNav{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:8px;margin:14px 0 12px}.dayBtn{border:1px solid var(--line);border-radius:18px;padding:11px 8px;background:rgba(255,255,255,.075);color:var(--text);text-align:center;min-height:62px}.dayBtn.active{border-color:rgba(98,230,184,.75);background:linear-gradient(135deg,rgba(98,230,184,.22),rgba(138,182,255,.12));box-shadow:0 10px 30px rgba(98,230,184,.08)}.dayBtn strong{display:block;font-size:.95rem}.dayBtn span{display:block;margin-top:3px;color:var(--muted);font-size:.68rem;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+
+/* Toolbar controls for search filtering and resetting completion state. */
+.toolbar{display:grid;grid-template-columns:1fr auto;gap:10px;margin:0 0 14px}.search{width:100%;border:1px solid var(--line);border-radius:18px;background:rgba(255,255,255,.08);color:var(--text);padding:13px 14px;outline:none;font-size:16px}.reset{border:1px solid var(--line);border-radius:18px;color:var(--text);background:rgba(255,255,255,.08);padding:0 14px;font-weight:900}
+
+/* Main two-column content grid and reusable card container styling. */
+.pageGrid{display:grid;gap:14px}.side{display:grid;gap:12px;align-content:start}.card{border:1px solid var(--line);border-radius:var(--radius);background:linear-gradient(135deg,rgba(255,255,255,.105),rgba(255,255,255,.052));box-shadow:0 18px 50px rgba(0,0,0,.24);padding:14px}.sectionHead{display:flex;align-items:end;justify-content:space-between;gap:12px;margin:4px 2px 10px}.sectionHead h2{margin:0;font-size:1rem;letter-spacing:-.02em}.sectionHead span{font-size:.78rem;color:var(--soft);font-weight:750}
+
+/* Snapshot and progress components used by the sidebar status cards. */
+.snapshot{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}.metric{border:1px solid rgba(255,255,255,.105);border-radius:18px;padding:12px;background:rgba(0,0,0,.16)}.metric strong{display:block;font-size:1.25rem;letter-spacing:-.04em}.metric span{display:block;margin-top:3px;color:var(--muted);font-size:.7rem;font-weight:900;letter-spacing:.08em;text-transform:uppercase}
+.progressWrap{display:grid;gap:8px}.progressTop{display:flex;justify-content:space-between;color:var(--muted);font-size:.82rem;font-weight:850}.progressTrack{height:10px;border-radius:999px;background:rgba(255,255,255,.08);overflow:hidden}.progressBar{height:100%;width:0%;background:linear-gradient(90deg,var(--green),var(--blue));transition:.2s ease}
+
+/* Static weekly guidance list cards. */
+.guideList{display:grid;gap:8px}.guide{border:1px solid rgba(255,255,255,.1);border-radius:16px;background:rgba(0,0,0,.14);padding:11px}.guide b{display:block;color:var(--green);font-size:.76rem;margin-bottom:3px}.guide span{color:var(--muted);font-size:.86rem;line-height:1.35}
+
+/* Exercise card list and completion state visuals. */
+.workoutList{display:grid;gap:10px;max-height:none;overflow:visible;padding-bottom:8px}.exercise{position:relative;border:1px solid var(--line);border-radius:22px;background:linear-gradient(135deg,rgba(255,255,255,.098),rgba(255,255,255,.045));padding:13px;display:grid;grid-template-columns:auto 1fr;gap:12px;align-items:start;transition:.18s ease}.exercise.done{opacity:.58;filter:saturate(.75)}.exercise.done .exName{text-decoration:line-through;text-decoration-thickness:2px;text-decoration-color:rgba(98,230,184,.8)}.exercise.altMode{border-color:rgba(185,156,255,.42);background:linear-gradient(135deg,rgba(185,156,255,.18),rgba(255,255,255,.045))}
+
+/* Custom checkbox appearance for exercise completion toggles. */
+.check{appearance:none;width:34px;height:34px;border-radius:12px;border:1px solid rgba(255,255,255,.22);background:rgba(0,0,0,.16);display:grid;place-items:center;margin:2px 0 0;flex:none}.check:checked{background:linear-gradient(135deg,var(--green),var(--blue));border:0}.check:checked:after{content:"✓";color:#06101b;font-weight:1000;font-size:1.05rem}
+
+/* Exercise metadata rows (name, muscle tag, prescription, cue text). */
+.exTop{display:flex;align-items:start;justify-content:space-between;gap:10px}.exName{font-size:1.04rem;font-weight:950;letter-spacing:-.025em;line-height:1.16}.num{color:var(--soft);font-size:.78rem;font-weight:950;margin-right:6px}.exMeta{display:flex;align-items:center;gap:7px}.altToggle{border:1px solid rgba(255,255,255,.2);border-radius:999px;padding:4px 8px;background:rgba(255,255,255,.07);color:var(--text);font-size:.64rem;font-weight:950;letter-spacing:.06em;min-width:42px}.altToggle.isAlt{border-color:rgba(185,156,255,.64);background:rgba(185,156,255,.24);color:#efe9ff}.altToggle:disabled{opacity:.4;cursor:not-allowed}.tag{border:1px solid currentColor;border-radius:999px;padding:5px 8px;font-size:.7rem;font-weight:950;white-space:nowrap;background:rgba(255,255,255,.055)}.g-Chest{color:var(--blue)}.g-Back{color:var(--green)}.g-Shoulders,.g-Rear-Delts{color:var(--purple)}.g-Quads,.g-Hamstrings,.g-Glutes,.g-Lower-Leg{color:var(--orange)}.g-Triceps{color:var(--red)}.g-Biceps{color:var(--yellow)}.g-Core{color:var(--teal)}.g-Calves,.g-Traps{color:var(--teal)}
+.prescription{display:grid;grid-template-columns:120px 1fr;gap:8px;margin-top:10px}.pill{border:1px solid rgba(255,255,255,.1);background:rgba(0,0,0,.16);border-radius:16px;padding:10px}.pill .k{color:var(--soft);font-size:.66rem;font-weight:950;text-transform:uppercase;letter-spacing:.08em}.pill .v{margin-top:3px;font-size:.9rem;font-weight:950;line-height:1.25}.tip{margin-top:10px;color:var(--muted);font-size:.89rem;line-height:1.43}.tip b{color:var(--text)}
+
+/* Finisher treatment appears as the final non-checkable card in the list. */
+.finish{border-color:rgba(247,215,116,.32);background:linear-gradient(135deg,rgba(247,215,116,.12),rgba(255,255,255,.05));grid-template-columns:auto 1fr}.finishIcon{width:34px;height:34px;border-radius:12px;display:grid;place-items:center;background:rgba(247,215,116,.16);border:1px solid rgba(247,215,116,.28);color:var(--yellow);font-weight:1000}
+
+/* Tablet breakpoint: introduce sticky sidebar and roomier card spacing. */
+@media(min-width:720px){.app{padding-left:22px;padding-right:22px}.pageGrid{grid-template-columns:330px 1fr;align-items:start}.side{position:sticky;top:182px}.snapshot{grid-template-columns:1fr 1fr}.workoutList{gap:12px}.exercise{padding:15px}.exName{font-size:1.14rem}}
+
+/* Desktop breakpoint: wider sidebar and two-column exercise feed. */
+@media(min-width:1024px){.pageGrid{grid-template-columns:360px 1fr}.workoutList{grid-template-columns:1fr 1fr;align-items:start}.finish{grid-column:1/-1}.heroCard{padding:22px}.dayBtn{min-height:66px}}
+
+/* Small-screen breakpoint: horizontal day scroller and single-column controls. */
+@media(max-width:719px){.hero{position:static;top:auto}}
+@media(max-width:560px){.app{padding-left:12px;padding-right:12px}.dayNav{overflow-x:auto;display:flex;gap:8px;scrollbar-width:none;margin-left:-2px;margin-right:-2px;padding:0 2px 8px}.dayNav::-webkit-scrollbar{display:none}.dayBtn{min-width:88px}.toolbar{grid-template-columns:1fr}.reset{min-height:44px}.prescription{grid-template-columns:1fr}.exTop{display:grid;grid-template-columns:1fr auto}.tag{font-size:.68rem}}
